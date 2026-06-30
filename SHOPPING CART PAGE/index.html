@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/STYLING/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <title>Home Page</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg" style="background-color:#e600ff6d ;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="books.png" alt="" class="image1"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" aria-current="page" href="/HOME PAGE/home.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/CATEGORIES PAGE/index.html">CATEGORIES</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/Book Details Page/index.html">DETAILS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/SHOPPING CART PAGE/index.html">YOUR CART</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            PRICING
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="/PAYMENT PAGE/index.html">Payment Details</a></li>
+                                <li><a class="dropdown-item" href="#">CONFIRM ORDER</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" aria-current="page" href="/LOGIN PAGE/index.html">LOGIN</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-outline-light" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="custom-shopping-cart-container">
+        <div class="custom-shopping-cart">
+            <h1 class="custom-cart-title">Shopping Cart</h1>
+            <p class="custom-item-count">3 Items</p>
+            <table class="custom-cart-table">
+                <thead>
+                    <tr>
+                        <th>Product Details</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="custom-product-details">
+                            <img class="custom-product-image" src="https://i.pinimg.com/736x/04/eb/7e/04eb7e56466998d24362e6b6be265b41.jpg" alt="book1">
+                            <div class="custom-product-info">
+                                <p class="custom-product-name">The Interaction</p>
+                                <span class="custom-product-category">BOOK</span>
+                                <a class="custom-remove-link" href="#">Remove</a>
+                            </div>
+                        </td>
+                        <td class="custom-quantity">
+                            <button class="custom-quantity-btn">-</button>
+                            <input class="custom-quantity-input" type="text" value="2">
+                            <button class="custom-quantity-btn">+</button>
+                        </td>
+                        <td class="custom-price">$44.00</td>
+                        <td class="custom-total">$88.00</td>
+                    </tr>
+                    <tr>
+                        <td class="custom-product-details">
+                            <img class="custom-product-image" src="https://i.pinimg.com/736x/01/2e/1a/012e1a93d6eeb0dc8619aabefb9e4fa8.jpg" alt="BOOK">
+                            <div class="custom-product-info">
+                                <p class="custom-product-name">EMMA</p>
+                                <span class="custom-product-category">BOOK</span>
+                                <a class="custom-remove-link" href="#">Remove</a>
+                            </div>
+                        </td>
+                        <td class="custom-quantity">
+                            <button class="custom-quantity-btn">-</button>
+                            <input class="custom-quantity-input" type="text" value="1">
+                            <button class="custom-quantity-btn">+</button>
+                        </td>
+                        <td class="custom-price">$249.99</td>
+                        <td class="custom-total">$249.99</td>
+                    </tr>
+                    <tr>
+                        <td class="custom-product-details">
+                            <img class="custom-product-image" src="https://i.pinimg.com/736x/06/7e/04/067e042823e5cb061457c40818e7f308.jpg" alt="BOOK">
+                            <div class="custom-product-info">
+                                <p class="custom-product-name">ENCHANTED SERIES</p>
+                                <span class="custom-product-category">BOOK</span>
+                                <a class="custom-remove-link" href="#">Remove</a>
+                            </div>
+                        </td>
+                        <td class="custom-quantity">
+                            <button class="custom-quantity-btn">-</button>
+                            <input class="custom-quantity-input" type="text" value="1">
+                            <button class="custom-quantity-btn">+</button>
+                        </td>
+                        <td class="custom-price">$119.99</td>
+                        <td class="custom-total">$119.99</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="#" class="custom-continue-shopping">← Continue Shopping</a>
+        </div>
+        <div class="custom-order-summary">
+            <h2 class="custom-summary-title">Order Summary</h2>
+            <div class="custom-summary-details">
+                <p class="custom-summary-item">Items <span class="custom-summary-value">$457.98</span></p>
+                <p class="custom-summary-item">Shipping 
+                    <select class="custom-summary-select">
+                        <option>Standard Delivery - $5.00</option>
+                    </select>
+                </p>
+                <p class="custom-summary-item">Promo Code 
+                    <input class="custom-summary-input" type="text" placeholder="Enter your code">
+                    <button class="custom-summary-btn">Apply</button>
+                </p>
+            </div>
+            <div class="custom-total-cost">
+                <p class="custom-total-cost-item">Total Cost <span class="custom-total-cost-value">$462.98</span></p>
+            </div>
+            <button class="custom-checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <footer>
+        <section class="contact-section">
+            <h2>Contact Us</h2>
+            <p>Have questions? Reach out to us anytime.</p>
+            <button class="footer-button">Get in Touch</button>
+        </section>
+        <div class="contact">
+            <h3>Contact Information</h3>
+            <ul>
+                <li><strong>Mr. Arif Riaz:</strong> 0300-0000000</li>
+                <li><strong>Prof. Zain Elias:</strong> 0300-0000001</li>
+                <li><strong>Ma'm Ayesha Ameen:</strong> 0300-0000002</li>
+                <li><strong>Mr. Mushtaq Hamid:</strong> 0300-0000003</li>
+            </ul>
+        </div>
+        <div class="socials">
+            <h3>Follow Us</h3>
+            <ul>
+                <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+                <li><a href="https://www.facebook.com" target="_blank">Facebook</a></li>
+                <li><a href="https://www.fiverr.com" target="_blank">Fiverr</a></li>
+                <li><a href="https://www.tiktok.com" target="_blank">TikTok</a></li>
+            </ul>
+        </div>
+    </footer>
+    
+</body>
+</html>

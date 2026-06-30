@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/STYLING/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <title>Home Page</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg" style="background-color:#e600ff6d ;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="books.png" alt="" class="image1"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" aria-current="page" href="/HOME PAGE/home.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/CATEGORIES PAGE/index.html">CATEGORIES</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/Book Details Page/index.html">DETAILS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/SHOPPING CART PAGE/index.html">YOUR CART</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            PRICING
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="/PAYMENT PAGE/index.html">Payment Details</a></li>
+                                <li><a class="dropdown-item" href="#">CONFIRM ORDER</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" aria-current="page" href="/LOGIN PAGE/index.html">LOGIN</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-outline-light" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="custom-payment-container">
+        <h1 class="custom-payment-title">Payment Details</h1>
+        <div class="custom-payment-content">
+            <!-- Payment Form Section -->
+            <form class="custom-payment-form">
+                <div class="custom-section">
+                    <h2 class="custom-section-title">Card Details</h2>
+                    <div class="custom-input-group">
+                        <label for="card-number">Card Number</label>
+                        <input type="text" id="card-number" placeholder="1234 5678 9123 4567" required>
+                    </div>
+                    <div class="custom-input-row">
+                        <div class="custom-input-group">
+                            <label for="expiry-date">Expiry Date</label>
+                            <input type="text" id="expiry-date" placeholder="MM/YY" required>
+                        </div>
+                        <div class="custom-input-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="123" required>
+                        </div>
+                    </div>
+                    <div class="custom-input-group">
+                        <label for="cardholder-name">Cardholder Name</label>
+                        <input type="text" id="cardholder-name" placeholder="John Doe" required>
+                    </div>
+                </div>
+
+                <div class="custom-section">
+                    <h2 class="custom-section-title">Billing Address</h2>
+                    <div class="custom-input-group">
+                        <label for="address-line1">Address Line 1</label>
+                        <input type="text" id="address-line1" placeholder="123 Main St" required>
+                    </div>
+                    <div class="custom-input-group">
+                        <label for="address-line2">Address Line 2</label>
+                        <input type="text" id="address-line2" placeholder="Apartment, Suite, etc.">
+                    </div>
+                    <div class="custom-input-row">
+                        <div class="custom-input-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" placeholder="New York" required>
+                        </div>
+                        <div class="custom-input-group">
+                            <label for="postal-code">Postal Code</label>
+                            <input type="text" id="postal-code" placeholder="10001" required>
+                        </div>
+                    </div>
+                    <div class="custom-input-group">
+                        <label for="country">Country</label>
+                        <select id="country" required>
+                            <option value="">Select Country</option>
+                            <option value="us">United States</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="ca">Canada</option>
+                            <option value="au">Australia</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="custom-payment-btn">Make Payment</button>
+            </form>
+
+            <!-- Order Summary Section -->
+            <div class="custom-order-summary">
+                <h2 class="custom-summary-title">Order Summary</h2>
+                <ul class="custom-summary-list">
+                    <li>
+                        <span>Product 1</span>
+                        <span>$88.00</span>
+                    </li>
+                    <li>
+                        <span>Product 2</span>
+                        <span>$249.00</span>
+                    </li>
+                    <li>
+                        <span>Product 3</span>
+                        <span>$119.00</span>
+                    </li>
+                    <li>
+                        <span>Shipping</span>
+                        <span>$5.00</span>
+                    </li>
+                    <li class="custom-summary-total">
+                        <span>Total</span>
+                        <span>$462.00</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <footer>
+        <section class="contact-section">
+            <h2>Contact Us</h2>
+            <p>Have questions? Reach out to us anytime.</p>
+            <button class="footer-button">Get in Touch</button>
+        </section>
+        <div class="contact">
+            <h3>Contact Information</h3>
+            <ul>
+                <li><strong>Mr. Arif Riaz:</strong> 0300-0000000</li>
+                <li><strong>Prof. Zain Elias:</strong> 0300-0000001</li>
+                <li><strong>Ma'm Ayesha Ameen:</strong> 0300-0000002</li>
+                <li><strong>Mr. Mushtaq Hamid:</strong> 0300-0000003</li>
+            </ul>
+        </div>
+        <div class="socials">
+            <h3>Follow Us</h3>
+            <ul>
+                <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+                <li><a href="https://www.facebook.com" target="_blank">Facebook</a></li>
+                <li><a href="https://www.fiverr.com" target="_blank">Fiverr</a></li>
+                <li><a href="https://www.tiktok.com" target="_blank">TikTok</a></li>
+            </ul>
+        </div>
+    </footer>
+    
+</body>
+</html>
